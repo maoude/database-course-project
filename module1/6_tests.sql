@@ -1,0 +1,9 @@
+-- Module 1: your tests. Each test runs alone and is undone afterwards.
+-- Start each test with one of these lines, without the first two dashes:
+--   -- TEST ACCEPT: title             a procedure works; the last SELECT returns true
+--   -- TEST REJECT: title             a procedure stops with RAISE EXCEPTION
+--   -- TEST CONSTRAINT: title         a statement breaks a constraint
+--   -- TEST FUNCTION: title           the last SELECT returns true
+--   -- TEST TRIGGER: title            the last SELECT returns true, and does not when the trigger is off
+--   -- TEST DENIED role_name: title   this role gets "permission denied"
+--   -- TEST ALLOWED role_name: title  this role can do it; the last SELECT returns true

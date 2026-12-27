@@ -1,0 +1,6 @@
+-- Module 2: NoSQL and AI.
+-- 1. A JSONB column with a CHECK and a GIN index.
+-- 2. The table embedding (item_id, model_id, embedding vector(n)) with an HNSW index (vector_cosine_ops).
+-- 3. The function find_similar(p_item_id integer, p_model_id text, p_top integer),
+--    which returns item_id and similarity (1 - cosine distance), nearest first, same model only.
+-- The vector extension is already installed.

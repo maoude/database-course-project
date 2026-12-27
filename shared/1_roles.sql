@@ -1,0 +1,1 @@
+-- The group's roles: at least 3, NOLOGIN, one for each responsibility. Written by all three students.

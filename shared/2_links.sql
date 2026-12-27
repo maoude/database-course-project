@@ -1,0 +1,1 @@
+-- Foreign keys between modules, one ALTER TABLE ... ADD CONSTRAINT for each link.

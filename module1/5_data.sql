@@ -1,0 +1,1 @@
+-- Module 1: at least 10 rows in every table, embeddings included. No real personal data.

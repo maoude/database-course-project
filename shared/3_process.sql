@@ -1,0 +1,4 @@
+-- The schema shared already exists.
+-- 1. One procedure that completes a process across at least 2 modules, safely for two users at once.
+-- 2. One search function that combines JOIN, a JSONB condition and vector distance (<=>).
+-- 3. REVOKE from PUBLIC and GRANT EXECUTE to the right roles.

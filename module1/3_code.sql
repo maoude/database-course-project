@@ -1,0 +1,2 @@
+-- Module 1: views, functions, procedures and triggers.
+-- Refuse a bad request with RAISE EXCEPTION. Do not use COMMIT inside a procedure.

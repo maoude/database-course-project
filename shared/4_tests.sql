@@ -1,0 +1,3 @@
+-- Tests of the shared work, in the same format as 6_tests.sql: at least one ACCEPT, REJECT, FUNCTION and CONCURRENT.
+-- A CONCURRENT test holds two calls, with a line "-- AND" between them. Two different users want the same thing
+-- at the same moment, and only one may succeed.

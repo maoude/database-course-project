@@ -1,0 +1,9 @@
+{
+  "group": 0,
+  "topic": "Write your topic here",
+  "members": [
+    {"name": "Student 1", "student_id": "", "git_email": "", "schema": "schema1", "sensitive_column": "table.column"},
+    {"name": "Student 2", "student_id": "", "git_email": "", "schema": "schema2", "sensitive_column": "table.column"},
+    {"name": "Student 3", "student_id": "", "git_email": "", "schema": "schema3", "sensitive_column": "table.column"}
+  ]
+}

@@ -1,0 +1,2 @@
+-- Module 2: REVOKE from PUBLIC first, then GRANT to the group's roles.
+-- The result must be exactly what access_matrix.csv says.

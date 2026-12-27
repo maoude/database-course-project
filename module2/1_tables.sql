@@ -1,0 +1,2 @@
+-- Module 2: standard SQL. CREATE SCHEMA first, then the tables with all their constraints and indexes.
+-- Do not mention another module here. Links between modules go in shared/2_links.sql.
